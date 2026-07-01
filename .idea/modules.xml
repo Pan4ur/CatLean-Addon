@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project version="4">
-  <component name="ProjectModuleManager">
-    <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/catlean-example-addon.main.iml" filepath="$PROJECT_DIR$/.idea/modules/catlean-example-addon.main.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/catlean-example-addon.test.iml" filepath="$PROJECT_DIR$/.idea/modules/catlean-example-addon.test.iml" />
-    </modules>
-  </component>
-</project>
